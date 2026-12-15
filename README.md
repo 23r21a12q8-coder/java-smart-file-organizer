@@ -49,5 +49,3 @@ Create a separate test folder and place a few copied sample files in it. First c
 
 The application processes files directly inside the selected folder; it does not recursively process files in subfolders. It creates an `Organized` folder inside the selected directory and skips directories.
 
-## Project scope
-This is a local educational utility. It does not upload, delete, or transmit files. Review the selected folder carefully before choosing the move option.
