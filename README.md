@@ -44,8 +44,4 @@ A command-line Java application that sorts files in a chosen folder into categor
 7. When prompted, enter the full path of a test folder, for example:
    `C:\Users\YourName\Downloads\FileOrganizerTest`
 
-## Safe testing
-Create a separate test folder and place a few copied sample files in it. First choose option `1` to preview. Try option `3` to copy files into category folders while keeping originals. Only try option `2` after confirming you understand that it moves files from the selected folder.
-
-The application processes files directly inside the selected folder; it does not recursively process files in subfolders. It creates an `Organized` folder inside the selected directory and skips directories.
 
